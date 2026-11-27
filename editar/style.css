@@ -1,0 +1,222 @@
+/* ===== Base ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #f0f4ff 0%, #e8eefc 100%);
+    color: #2d3142;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    color: #4a3aff;
+    margin: 0 0 20px;
+    font-weight: 700;
+}
+
+/* ===== Formulário ===== */
+form {
+    max-width: 450px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(74, 58, 255, 0.12);
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #4f5565;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #d5d9e5;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fafbff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #4a3aff;
+    box-shadow: 0 0 0 3px rgba(74, 58, 255, 0.15);
+    background: #ffffff;
+}
+
+/* ===== Botões ===== */
+button,
+#btn-save-edit {
+    display: block;
+    width: 100%;
+    margin: 18px 0 0;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
+}
+
+button[type="submit"] {
+    background: linear-gradient(135deg, #4a3aff, #7b5cff);
+}
+
+#btn-save-edit {
+    max-width: none !important;
+    background: linear-gradient(135deg, #00b894, #00cec9) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 12px 15px !important;
+    margin: 10px 0 0 !important;
+}
+
+button:hover,
+#btn-save-edit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+    filter: brightness(1.05);
+}
+
+button:active,
+#btn-save-edit:active {
+    transform: translateY(0);
+}
+
+/* ===== Divisor ===== */
+hr {
+    max-width: 1000px;
+    margin: 40px auto 30px;
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #b8c1ec, transparent);
+}
+
+/* ===== Tabela ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(74, 58, 255, 0.12);
+}
+
+th,
+td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e6e9f2;
+}
+
+th {
+    background: #4a3aff;
+    color: #ffffff;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr:nth-child(even) {
+    background: #f7f8fd;
+}
+
+tbody tr:hover {
+    background: #eceeff;
+}
+
+/* Botões pequenos dentro da tabela (Editar / Excluir) */
+td button {
+    display: inline-block;
+    width: auto;
+    margin: 0 4px 0 0;
+    padding: 6px 12px;
+    font-size: 13px;
+    background: #4a3aff;
+}
+
+td button:last-child {
+    background: #e74c3c;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 700px) {
+    .container {
+        overflow-x: auto;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+#campoPesquisa {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 16px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #222;
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#campoPesquisa:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+}
+
+#campoPesquisa::placeholder {
+    color: #999;
+}
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filtros #campoPesquisa {
+    flex: 1;
+    width: auto;
+    max-width: 200px;
+    margin: 0;
+}
+
+.filtros #filtroCategoria {
+    flex: 0 0 auto;
+    width: 220px;
+    margin: 0;
+}
